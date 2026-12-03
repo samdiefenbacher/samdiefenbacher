@@ -1,16 +1,15 @@
-## Hi there 👋
+# Sam Diefenbacher
 
-<!--
-**samdiefenbacher/samdiefenbacher** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build full-stack products and developer integrations. Recent work focuses on self-hosted learning tools and connecting APIs to AI assistants.
 
-Here are some ideas to get you started:
+## Selected projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[Tenure](https://github.com/samdiefenbacher/tenure)** — A self-hosted learning platform that generates courses from a prompt, then delivers lessons, labs, quizzes, exams, tutoring, and a code runner for five languages. Built with Go, Svelte, and PostgreSQL.
+- **[Hevy MCP](https://github.com/samdiefenbacher/hevy-mcp)** — An MCP server that lets assistants work with Hevy workout history, routines, and profile data.
+- **[Spotify MCP](https://github.com/samdiefenbacher/spotify-mcp)** — A TypeScript MCP server for Spotify's Web API, including playlist and playback tools, OAuth setup, and Docker support.
+
+## Tools I work with
+
+Go · TypeScript and JavaScript · Svelte · PostgreSQL · Docker · REST APIs · MCP
+
+Outside of code, I enjoy gaming and getting outdoors.
